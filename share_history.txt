@@ -175,13 +175,20 @@
 
     1127：数字电路 复盘 
 
-    1204：verilog
+    1204：verilog标准协议
+        标准协议：verilog基础语法、数据类型、模块、端口、参数、宏定义、常量、变量、运算符、流程控制语句、任务和函数等
 
-    1211：verilog
+    1211：verilog标准协议
+        systemverilog基础语法、数据类型、模块、端口、参数、宏定义、常量、变量、运算符、流程控制语句、任务和函数等；对照verilog和systemverilog的区别，systemverilog的扩展特性等
 
-    1218：verilog
+    1218：verilog标准协议
+        各种电路器件的verilog、systemverilog实现方法，组合逻辑、时序逻辑、状态机、FIFO、RAM、ROM等
 
-    1225：verilog
+    1225：verilog标准协议
+        verilog、systemverilog的高级特性，interface、covergroup、constraint、assertion等
+
+    0102：verilog标准协议
+        verilog、systemverilog学习总结、复盘
 
 
 

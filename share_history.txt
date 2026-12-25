@@ -136,7 +136,6 @@
 1~5：
     0717：    自动上传回归
     
-    出题顺序：黄冬、吴俊、燕宁、悦彬、一航
     0724：   tclsh脚本自动打包
 
     0731：   temp reg case 1:
@@ -175,10 +174,10 @@
 
     1127：数字电路 复盘 
 
-    1204：verilog标准协议
+    1204：verilog标准协议 --- 黄冬
         标准协议：verilog基础语法、数据类型、模块、端口、参数、宏定义、常量、变量、运算符、流程控制语句、任务和函数等
 
-    1211：verilog标准协议
+    1211：verilog标准协议  --- 一航
         systemverilog基础语法、数据类型、模块、端口、参数、宏定义、常量、变量、运算符、流程控制语句、任务和函数等；对照verilog和systemverilog的区别，systemverilog的扩展特性等
 
     1218：verilog标准协议
@@ -188,6 +187,12 @@
         verilog、systemverilog的高级特性，interface、covergroup、constraint、assertion等
 
     0102：verilog标准协议
+        二轮：电路器件及verilog、systemverilog：打拍、格雷码、原码/补码/反码；
+
+    0109：verilog标准协议
+        二轮：高级语法特性
+
+    0116：verilog标准协议
         verilog、systemverilog学习总结、复盘
 
 
